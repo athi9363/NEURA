@@ -1,0 +1,24 @@
+# Python virtual environments and caches
+venv/
+friday_env/
+__pycache__/
+*.pyc
+*.log
+
+# Sensitive API credentials and configuration
+.env
+.env.local
+NEURA/.env
+NEURA/credentials.json
+NEURA/token.json
+
+# Next.js and frontend dependencies
+web/node_modules/
+web/.next/
+web/out/
+web/.env.local
+
+# IDE and misc directories
+.sixth/
+.DS_Store
+*.pem

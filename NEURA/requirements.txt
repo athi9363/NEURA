@@ -1,0 +1,9 @@
+livekit-agents
+livekit-plugins-openai
+livekit-plugins-silero
+livekit-plugins-elevenlabs
+mem0ai
+ddgs
+requests
+python-dotenv
+psutil
